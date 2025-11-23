@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Login</title>
+</head>
+<body>
+
+<div class="container">
+    <div class="left">
+        <h2>Bem-vindo</h2>
+        <p>Acesse sua conta agora mesmo</p>
+        <button onclick="window.location.href='cadastro.html'">CRIAR CONTA</button>
+    </div>
+
+    <div class="right">
+        <h2>ACESSAR SUA CONTA</h2>
+
+        <input id="loginEmail" class="input" type="email" placeholder="Email">
+        <input id="loginSenha" class="input" type="password" placeholder="Senha">
+
+        <button class="btn" onclick="login()">ENTRAR</button>
+    </div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

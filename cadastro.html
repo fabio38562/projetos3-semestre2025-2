@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Criar Conta</title>
+</head>
+<body>
+
+<div class="container">
+    <div class="left">
+        <h2>Bem-vindo</h2>
+        <p>Acesse sua conta agora mesmo</p>
+        <button onclick="window.location.href='index.html'">ENTRAR</button>
+    </div>
+
+    <div class="right">
+        <h2>Crie sua conta</h2>
+
+        <input id="cadNome" class="input" placeholder="Nome">
+        <input id="cadEmail" class="input" type="email" placeholder="Email">
+        <input id="cadSenha" class="input" type="password" placeholder="Senha">
+
+        <button class="btn" onclick="cadastrar()">CADASTRAR</button>
+    </div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Serviços</title>
+</head>
+<body>
+
+<div class="container">
+    <div class="left">
+        <h3 id="emailUser"></h3>
+        <button onclick="logout()" class="btn-sair">Sair da conta</button>
+    </div>
+
+    <div class="right">
+        <h2>Escolha o tipo de serviço</h2>
+
+        <select id="servicoSelecionado" class="input">
+            <option value="Limpeza">Limpeza</option>
+            <option value="Formatação">Formatação</option>
+            <option value="Conserto">Conserto</option>
+            <option value="Troca de pasta térmica">Troca de pasta térmica</option>
+            <option value="Montagem de computador">Montagem de computador</option>
+        </select>
+
+        <button class="btn" onclick="solicitarServico()">Solicitar serviço</button>
+    </div>
+</div>
+
+<script type="module" src="app.js"></script>
+
+<script>
+    document.getElementById("emailUser").innerText =
+        localStorage.getItem("nomeUser") + " (" + localStorage.getItem("emailUser") + ")";
+</script>
+
+</body>
+</html>
